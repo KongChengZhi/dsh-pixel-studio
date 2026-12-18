@@ -29,3 +29,6 @@ Thumbs.db
 *.log
 *.tmp
 cli-anything/
+
+# E2E test scratch outputs (tests/tmp_e2e/ at any depth)
+**/tests/tmp_e2e/
